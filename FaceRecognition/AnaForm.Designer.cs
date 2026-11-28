@@ -64,7 +64,7 @@ namespace FaceRecognition
             btnKameraBaslat.Location = new Point(12, 502);
             btnKameraBaslat.Size = new Size(150, 34);
             btnKameraBaslat.TabIndex = 0;
-            btnKameraBaslat.Text = "📷 Kamerayı Başlat";
+            btnKameraBaslat.Text = "📷 Kamerayı &Başlat";
             btnKameraBaslat.UseVisualStyleBackColor = true;
             btnKameraBaslat.Click += btnKameraBaslat_Click;
             btnKameraBaslat.Name = "btnKameraBaslat";
@@ -75,7 +75,7 @@ namespace FaceRecognition
             btnKameraDurdur.Location = new Point(168, 502);
             btnKameraDurdur.Size = new Size(150, 34);
             btnKameraDurdur.TabIndex = 1;
-            btnKameraDurdur.Text = "■ Kamerayı Durdur";
+            btnKameraDurdur.Text = "■ Kamerayı &Durdur";
             btnKameraDurdur.UseVisualStyleBackColor = true;
             btnKameraDurdur.Click += btnKameraDurdur_Click;
             btnKameraDurdur.Enabled = false;
@@ -87,7 +87,7 @@ namespace FaceRecognition
             btnGorselSec.Location = new Point(324, 502);
             btnGorselSec.Size = new Size(150, 34);
             btnGorselSec.TabIndex = 2;
-            btnGorselSec.Text = "🖼 Görüntü Seç...";
+            btnGorselSec.Text = "🖼 &Görüntü Seç...";
             btnGorselSec.UseVisualStyleBackColor = true;
             btnGorselSec.Click += btnGorselSec_Click;
             btnGorselSec.Name = "btnGorselSec";
@@ -161,7 +161,8 @@ namespace FaceRecognition
             //
             lblEtiket.AutoSize = true;
             lblEtiket.Location = new Point(10, 28);
-            lblEtiket.Text = "Etiket:";
+            lblEtiket.TabIndex = 3;
+            lblEtiket.Text = "E&tiket:";
             lblEtiket.Name = "lblEtiket";
             //
             // txtEtiket
@@ -178,7 +179,7 @@ namespace FaceRecognition
             btnOrnekEkle.Location = new Point(10, 56);
             btnOrnekEkle.Size = new Size(136, 32);
             btnOrnekEkle.TabIndex = 5;
-            btnOrnekEkle.Text = "Örnek Ekle (1)";
+            btnOrnekEkle.Text = "Örnek Ekle (&1)";
             btnOrnekEkle.UseVisualStyleBackColor = true;
             btnOrnekEkle.Click += btnOrnekEkle_Click;
             btnOrnekEkle.Name = "btnOrnekEkle";
@@ -188,7 +189,7 @@ namespace FaceRecognition
             btnHizliOrnek.Location = new Point(152, 56);
             btnHizliOrnek.Size = new Size(136, 32);
             btnHizliOrnek.TabIndex = 6;
-            btnHizliOrnek.Text = "Hızlı 10 Örnek";
+            btnHizliOrnek.Text = "&Hızlı 10 Örnek";
             btnHizliOrnek.UseVisualStyleBackColor = true;
             btnHizliOrnek.Click += btnHizliOrnek_Click;
             btnHizliOrnek.Name = "btnHizliOrnek";
@@ -217,7 +218,7 @@ namespace FaceRecognition
             btnEgit.Location = new Point(152, 252);
             btnEgit.Size = new Size(136, 30);
             btnEgit.TabIndex = 9;
-            btnEgit.Text = "Modeli Eğit";
+            btnEgit.Text = "Modeli &Eğit";
             btnEgit.UseVisualStyleBackColor = false;
             btnEgit.Click += btnEgit_Click;
             btnEgit.Name = "btnEgit";

@@ -63,6 +63,11 @@ C# / .NET 10 (`net10.0-windows`), Windows Forms.
 |---|---|
 | ![Tanıma](docs/screenshots/1-tanima.png) | ![Eğitim](docs/screenshots/2-egitim.png) |
 
+> **Ekran görüntülerindeki yüzler gerçek kişilere ait değildir.** Gizlilik ve föydeki "izinsiz kimlik takibi yapılmaz" kuralı gereği,
+> <https://thispersondoesnotexist.com> sitesinden alınan, yapay zekâ (StyleGAN) ile üretilmiş iki yüz kullanılmıştır.
+> Her biri **Görüntü Seç** ile açılıp **Hızlı 10 Örnek** ile "Kisi A" ve "Kisi B" etiketleriyle kaydedilmiş, ardından model eğitilmiştir.
+> Test aynı görüntülerle yapıldığı için güven %100 çıkmaktadır; kamerayla farklı açı ve ışıkta alınan örneklerde değer daha düşük olur.
+
 ## Bilinen sınırlamalar / geliştirme notları
 
 - LBPH basit ve hızlı bir yöntemdir; ışık değişimine ve yüz açısına duyarlıdır. Her etiket için farklı açılardan 10-20 örnek önerilir.
