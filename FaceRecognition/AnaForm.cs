@@ -218,9 +218,29 @@ namespace FaceRecognition
             }
         }
 
+        // Kamera hızını (saniyedeki kare sayısı) ölçmek için
+        private int kareSayaci;
+        private int sonFps;
+        private DateTime fpsBaslangic = DateTime.Now;
+
+        private void FpsGuncelle()
+        {
+            kareSayaci++;
+            double gecen = (DateTime.Now - fpsBaslangic).TotalSeconds;
+            if (gecen >= 1)
+            {
+                sonFps = (int)Math.Round(kareSayaci / gecen);
+                kareSayaci = 0;
+                fpsBaslangic = DateTime.Now;
+            }
+        }
+
         private void SonucuGoster(List<YuzSonucu> sonuclar)
         {
-            lblYuzSayisi.Text = $"Karedeki yüz sayısı: {sonuclar.Count}";
+            FpsGuncelle();
+            lblYuzSayisi.Text = kamera.Calisiyor
+                ? $"Karedeki yüz sayısı: {sonuclar.Count}    |    Kamera: {sonFps} FPS"
+                : $"Karedeki yüz sayısı: {sonuclar.Count}";
 
             if (sonuclar.Count == 0)
             {

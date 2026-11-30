@@ -45,6 +45,7 @@ C# / .NET 10 (`net10.0-windows`), Windows Forms.
 - **İsteğe bağlı geliştirmeler:**
   - Algılanan yüzleri ayrı klasöre kaydetme (saniyede en fazla bir kayıt)
   - Birden fazla yüzü aynı karede işaretleme
+  - Kamera çalışırken saniyedeki kare sayısının (**FPS**) gösterilmesi
   - Basit eğitim/veri ekleme ekranı (etiket ekleme, hızlı örnek toplama, etiket silme, açılışta otomatik eğitim)
 
 ### Sınıf tasarımı
